@@ -254,18 +254,20 @@
     <div class="project-list">
 
         <article class="project-card">
-            <a href="loop-f5/" class="project-media" aria-label="Explore the Looped Transformers for Flow-Matching TTS demo">
-                <img src="loop-f5/assets/animations/loop-flow.gif" width="1000" height="761"
-                     alt="Animated comparison of seven Transformer layouts with the same 18 block calls.">
+            <a href="dual-fm/" class="project-media" aria-label="Explore the Dual Flow Matching demo">
+                <picture>
+                    <source media="(prefers-reduced-motion: reduce)" srcset="dual-fm/assets/fm-vs-dual-fm-preview.png">
+                    <img src="dual-fm/assets/fm-vs-dual-fm-preview.gif" width="1000" height="761" loading="lazy"
+                         alt="Side-by-side checkerboard comparison of one ordinary Flow Matching trajectory and two coupled Dual Flow Matching trajectories.">
+                </picture>
             </a>
             <div class="project-info">
-                <p class="paper-status">ICASSP 2027 · Submitted</p>
-                <h3 class="project-title"><a href="loop-f5/">Depth Through Recurrence: Looped Transformers for Flow-Matching TTS</a></h3>
-                <p class="paper-authors"><strong>Jiabao Ai</strong>, Peng Han, Yuchen Song, Zhengjun Yue</p>
-                <p class="project-summary">How the amount, order, and placement of weight reuse shape flow-matching TTS at a fixed computation budget.</p>
+                <p class="paper-status accepted">ICLR 2027 · Accepted</p>
+                <h3 class="project-title"><a href="dual-fm/">Dual Flow Matching: Learning Coupled Flows from Paired Views of a Shared Target</a></h3>
+                <p class="paper-authors">Han Peng*, <strong>Jiabao Ai*</strong>, Ruize Xu, Qiyu Kang<br><small>* Equal contribution</small></p>
+                <p class="project-summary">Two noisy views of one target, evolved together by a shared network.</p>
                 <div class="paper-links">
-                    <a href="https://arxiv.org/abs/2609.29768">Paper ↗</a>
-                    <a href="loop-f5/">Demo ↗</a>
+                    <a href="dual-fm/">Demo ↗</a>
                 </div>
             </div>
         </article>
@@ -294,20 +296,17 @@
         </article>
 
         <article class="project-card">
-            <a href="dual-fm/" class="project-media" aria-label="Explore the Dual Flow Matching demo">
-                <picture>
-                    <source media="(prefers-reduced-motion: reduce)" srcset="dual-fm/assets/fm-vs-dual-fm-preview.png">
-                    <img src="dual-fm/assets/fm-vs-dual-fm-preview.gif" width="1000" height="761" loading="lazy"
-                         alt="Side-by-side checkerboard comparison of one ordinary Flow Matching trajectory and two coupled Dual Flow Matching trajectories.">
-                </picture>
+            <a href="loop-f5/" class="project-media" aria-label="Explore the Looped Transformers for Flow-Matching TTS demo">
+                <img src="loop-f5/assets/animations/loop-flow.gif" width="1000" height="761"
+                     alt="Animated comparison of seven Transformer layouts with the same 18 block calls.">
             </a>
             <div class="project-info">
-                <h3 class="project-title"><a href="dual-fm/">Dual Flow Matching: Learning Coupled Flows from Paired Views of a Shared Target</a></h3>
-                <p class="paper-authors">Han Peng*, <strong>Jiabao Ai*</strong>, Ruize Xu, Qiyu Kang<br><small>* Equal contribution</small></p>
-                <p class="paper-status">Submitted to ICLR 2027</p>
-                <p class="project-summary">Two noisy views of one target, evolved together by a shared network.</p>
+                <h3 class="project-title"><a href="loop-f5/">Depth Through Recurrence: Looped Transformers for Flow-Matching TTS</a></h3>
+                <p class="paper-authors"><strong>Jiabao Ai</strong>, Peng Han, Yuchen Song, Zhengjun Yue</p>
+                <p class="project-summary">How the amount, order, and placement of weight reuse shape flow-matching TTS at a fixed computation budget.</p>
                 <div class="paper-links">
-                    <a href="dual-fm/">Demo ↗</a>
+                    <a href="https://arxiv.org/abs/2609.29768">Paper ↗</a>
+                    <a href="loop-f5/">Demo ↗</a>
                 </div>
             </div>
         </article>
